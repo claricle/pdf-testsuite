@@ -1,0 +1,284 @@
+%PDF-1.4
+%Â©Â©
+% Copyright Â© PDF Association
+
+%! [0] EXAMPLE | 32000-2:2020 | Appendix H | 7
+1 0 obj                                           % Catalog object used to locate everything else
+<<
+    /Type /Catalog
+    /Pages 3 0 R
+>>
+endobj
+
+2 0 obj                                           % Document Info entry
+<<
+    /Subject (Add three annots and update info)   % The document's subject.
+    /Title (Add three annots and update info)     % The document's title.
+    /CreationDate (D:20210728170141-08'00')       % The document's creation date.
+    /Author (PDF Association © 2023)              % The document's author.
+>>
+endobj
+
+3 0 obj                                           % Pages catalog, containing a single page
+<<
+    /Type /Pages
+    /Kids [ 4 0 R ]
+    /Count 1
+>>
+endobj
+
+4 0 obj                                           % Page dictionary
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources
+    <<
+        /Font
+        <<
+            /F1 5 0 R
+        >>
+    >>
+    /Contents 6 0 R
+>>
+endobj
+
+5 0 obj                                           % Font dictionary
+<<
+    /Type /Font
+    /Subtype /Type1
+    /BaseFont /Helvetica
+>>
+endobj
+
+6 0 obj                                           % Page contents for page 1
+<<
+    /Length 125
+>>
+stream
+%! [1] REPLACE | ...
+BT
+    1 0 0 1 5 300 Tm
+    /F1 20 Tf
+    (Add three annotations and update metadata) Tj
+ET
+%! [1]
+endstream
+endobj
+
+xref
+0 7
+0000000000 65535 f
+0000000099 00000 n
+0000000254 00000 n
+0000000656 00000 n
+0000000820 00000 n
+0000001089 00000 n
+0000001240 00000 n
+trailer
+<<
+    /Size 7
+    /Root 1 0 R
+    /Info 2 0 R
+>>
+startxref
+1499
+%%EOF
+
+4 0 obj                                           % Updated page dictionary
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources
+    <<
+        /Font
+        <<
+            /F1 5 0 R
+        >>
+    >>
+    /Contents 6 0 R
+    /Annots 7 0 R
+>>
+endobj
+
+7 0 obj                                           % Annotation array
+[ 8 0 R 9 0 R 10 0 R 11 0 R ]
+endobj
+
+8 0 obj                                           % Annotation 1
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 140 350 160 370 ]
+    /Contents (Text #1)
+    /Open true
+>>
+endobj
+
+9 0 obj                                           % Annotation 2
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 240 350 260 370 ]
+    /Contents (Text #2)
+    /Open false
+>>
+endobj
+
+10 0 obj                                          % Annotation 3
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 140 250 160 270 ]
+    /Contents (Text #3)
+    /Open true
+>>
+endobj
+
+11 0 obj                                          % Annotation 4
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 240 250 260 270 ]
+    /Contents (Text #4)
+    /Open false
+>>
+endobj
+
+xref
+0 1
+0000000000 65535 f
+4 1
+0000001740 00000 n
+7 5
+0000002036 00000 n
+0000002147 00000 n
+0000002341 00000 n
+0000002536 00000 n
+0000002730 00000 n
+trailer
+<<
+    /Size 12
+    /Root 1 0 R
+    /Info 2 0 R
+    /Prev 1499
+>>
+startxref
+2925
+%%EOF
+
+10 0 obj                                          % Updated annotation 3
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 140 250 160 270 ]
+    /Contents (Modified Text #3)
+    /Open true
+>>
+endobj
+
+xref
+0 1
+0000000000 65535 f
+10 1
+0000003193 00000 n
+trailer
+<<
+    /Size 12
+    /Root 1 0 R
+    /Info 2 0 R
+    /Prev 2925
+>>
+startxref
+3404
+%%EOF
+
+7 0 obj                                           % Updated annotation array
+[ 10 0 R 11 0 R ]
+endobj
+
+xref
+0 1
+0000000008 65535 f
+7 3
+0000003568 00000 n
+0000000009 00000 f
+0000000000 00000 f
+trailer
+<<
+    /Size 12
+    /Root 1 0 R
+    /Info 2 0 R
+    /Prev 3404
+>>
+startxref
+3675
+%%EOF
+
+2 0 obj                                           % Updated document info entry
+<<
+    /Subject (Add three annotations and update metadata)
+    /Title (Add three annotations and update metadata)
+    /CreationDate (D:20210728170141-08'00')
+    /ModDate (D:20210815170133-08'00')
+    /Author (PDF Association © 2023)
+>>
+endobj
+
+7 0 obj                                           % Updated annotation array
+[ 10 0 R 11 0 R 8 1 R 9 1 R 12 0 R ]
+endobj
+
+8 1 obj                                           % New annotation 1
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 140 350 160 370 ]
+    /Contents (New Text #1)
+    /Open true
+>>
+endobj
+
+9 1 obj                                           % New annotation 2
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 240 350 260 370 ]
+    /Contents (New Text #2)
+    /Open false
+>>
+endobj
+
+12 0 obj                                          % New annotation 5
+<<
+    /Type /Annot
+    /Subtype /Text
+    /Rect [ 190 200 210 220 ]
+    /Contents (New Text #3)
+    /Open true
+>>
+endobj
+
+xref
+0 1
+0000000000 65535 f
+2 1
+0000003878 00000 n
+7 3
+0000004214 00000 n
+0000004340 00001 n
+0000004542 00001 n
+12 1
+0000004745 00000 n
+trailer
+<<
+    /Size 13
+    /Root 1 0 R
+    /Info 2 0 R
+    /Prev 3675
+>>
+startxref
+4947
+%%EOF
+%! [0]

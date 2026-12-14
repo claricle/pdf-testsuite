@@ -1,0 +1,244 @@
+%PDF-1.4
+%©©
+% Copyright © PDF Association
+
+%! [0] EXAMPLE | 32000-2:2020 | Appendix H | 6
+1 0 obj                                           % Catalog object used to locate everything else
+<<
+    /Type /Catalog
+    /Pages 3 0 R
+    /Outlines 12 0 R
+>>
+endobj
+
+2 0 obj                                           % Document Info entry
+<<
+    /Subject (Outrline hierarchy)                 % The document's subject.
+    /Title (Outline hierarchy)                    % The document's title.
+    /CreationDate (D:20210728170141-08'00')       % The document's creation date.
+    /Author (PDF Association � 2023)              % The document's author.
+>>
+endobj
+
+3 0 obj                                           % Pages catalog
+<<
+    /Type /Pages
+    /Kids [ 4 0 R 5 0 R 6 0 R ]
+    /Count 3
+>>
+endobj
+
+4 0 obj                                           % Page number 1
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Contents 8 0 R
+    /Resources 11 0 R
+>>
+endobj
+
+5 0 obj                                           % Page number 2
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Contents 9 0 R
+    /Resources 11 0 R
+>>
+endobj
+
+6 0 obj                                           % Page number 3
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Contents 10 0 R
+    /Resources 11 0 R
+>>
+endobj
+
+7 0 obj                                           % Font dictionary
+<<
+    /Type /Font
+    /Subtype /Type1
+    /BaseFont /Helvetica
+>>
+endobj
+
+8 0 obj                                           % Page contents for page 1
+<<
+    /Length 209
+>>
+stream
+%! [1] REPLACE | ...
+BT
+  1 0 0 1 25 450 Tm
+  /F1 30 Tf
+  (Document) Tj
+  /F1 20 Tf
+  0 -100 Td
+  (Section 1) Tj
+  0 -100 Td
+  (Section 2) Tj
+  /F1 15 Tf
+  0 -100 Td
+  (Subsection 1) Tj
+ET
+%! [1]
+endstream
+endobj
+
+9 0 obj                                           % Page contents for page 2
+<<
+    /Length 135
+>>
+stream
+%! [2] REPLACE | ...
+BT
+  1 0 0 1 25 400 Tm
+  /F1 20 Tf
+  (Section 3) Tj
+  /F1 15 Tf
+  0 -200 Td
+  (Subsection 2) Tj
+ET
+%! [2]
+endstream
+endobj
+
+10 0 obj                                          % Page contents for page 3
+<<
+    /Length 86
+>>
+stream
+%! [3] REPLACE | ...
+BT
+  1 0 0 1 25 400 Tm
+  /F1 30 Tf
+  (Summary) Tj
+ET
+%! [3]
+endstream
+endobj
+
+11 0 obj                                          % Resources dictionary
+<<
+    /Font
+    <<
+        /F1 7 0 R
+    >>
+>>
+endobj
+
+12 0 obj                                          % Outline dictionary
+<<
+    /First 13 0 R
+    /Last 19 0 R
+    /Count 7
+>>
+endobj
+
+13 0 obj                                          % Document dictionary
+<<
+    /Title ( Document )
+    /Parent 12 0 R
+    /Next 19 0 R
+    /First 14 0 R
+    /Last 17 0 R
+    /Count 4
+    /Dest [ 4 0 R /XYZ 0 477.447 1 ]
+>>
+endobj
+
+14 0 obj                                          % Section 1 dictionary
+<<
+    /Title ( Section 1 )
+    /Parent 13 0 R
+    /Next 15 0 R
+    /Dest [ 4 0 R /XYZ 0 366.128 1 ]
+>>
+endobj
+
+15 0 obj                                          % Section 2 dictionary
+<<
+    /Title ( Section 2 )
+    /Parent 13 0 R
+    /Prev 14 0 R
+    /Next 17 0 R
+    /First 16 0 R
+    /Last 16 0 R
+    /Count 1
+    /Dest [ 4 0 R /XYZ 0 268.596 1 ]
+>>
+endobj
+
+16 0 obj                                          % Subsection 1 dictionary
+<<
+    /Title ( Subsection 1 )
+    /Parent 15 0 R
+    /Dest [ 4 0 R /XYZ 0 168.213 1 ]
+>>
+endobj
+
+17 0 obj                                          % Section 3 dictionary
+<<
+    /Title ( Section 3 )
+    /Parent 13 0 R
+    /Prev 15 0 R
+    /First 18 0 R
+    /Last 18 0 R
+    /Count -1
+    /Dest [ 5 0 R /XYZ 0 416.681 1 ]
+>>
+endobj
+
+18 0 obj                                          % Subsection 2 dictionary
+<<
+    /Title ( Subsection 2 )
+    /Parent 17 0 R
+    /Dest [ 5 0 R /XYZ 0 223.149 1 ]
+>>
+endobj
+
+19 0 obj                                          % Summary dictionary
+<<
+    /Title ( Summary )
+    /Parent 12 0 R
+    /Prev 13 0 R
+    /Dest [ 6 0 R /XYZ 0 439.149 1 ]
+>>
+endobj
+
+xref
+0 20
+0000000000 65535 f
+0000000099 00000 n
+0000000276 00000 n
+0000000678 00000 n
+0000000828 00000 n
+0000001024 00000 n
+0000001220 00000 n
+0000001417 00000 n
+0000001568 00000 n
+0000001911 00000 n
+0000002180 00000 n
+0000002399 00000 n
+0000002537 00000 n
+0000002678 00000 n
+0000002921 00000 n
+0000003115 00000 n
+0000003378 00000 n
+0000003560 00000 n
+0000003806 00000 n
+0000003988 00000 n
+trailer
+<<
+    /Size 20
+    /Root 1 0 R
+    /Info 2 0 R
+>>
+startxref
+4178
+%%EOF
+%! [0]

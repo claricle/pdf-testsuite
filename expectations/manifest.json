@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "suite": "pdf-testsuite",
+  "oracle": {
+    "gem": "pdfrb",
+    "version": "0.8.13"
+  },
+  "corpus": {
+    "annex-h/add-four-text-annotations.pdf": {
+      "sha256": "0adea18b3e8cc7616b1f2b8f65343a49ad973550eff10a22309319b834469009",
+      "size": 3014,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 12,
+      "pages": 1
+    },
+    "annex-h/add-three-annotations-and-update-metadata.pdf": {
+      "sha256": "a6271aa7a8039023cf3001cb48a6a7b322182db5194a3f593d61f820bc4f1587",
+      "size": 4923,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 13,
+      "pages": 1
+    },
+    "annex-h/delete-two-annotations.pdf": {
+      "sha256": "2b90ef23568daa0a83f426e24f93f91356e5703b782c615df955eac6a3b39d56",
+      "size": 3648,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 12,
+      "pages": 1
+    },
+    "annex-h/hierarchical-lists.pdf": {
+      "sha256": "a0d855c7b287ba7d9675bc26811d56a9f69449686a47f23546fd69e74d75bcd5",
+      "size": 7036,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 33,
+      "pages": 1
+    },
+    "annex-h/minimal-pdf-file.pdf": {
+      "sha256": "cd4ae01f05b0f0ca44d14b5e8bace2c69cee9f296be9ef85487acf297be5c8d9",
+      "size": 1636,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 7,
+      "pages": 1
+    },
+    "annex-h/modify-text-of-one-annotation.pdf": {
+      "sha256": "a3de543f69cccc85db59cbf5b2dae5c64134547b494040b687130162f04931f0",
+      "size": 3367,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 12,
+      "pages": 1
+    },
+    "annex-h/outline-hierarchy.pdf": {
+      "sha256": "155e8e0a1a7b6930d3e52d3b9dad35fe8f1635e5e2e084dccbedbce4af721362",
+      "size": 4443,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 20,
+      "pages": 3
+    },
+    "annex-h/page-tree.pdf": {
+      "sha256": "3a51938a98563ec06d63a6a213cb46801b800ece59081745173ac0e267c256e3",
+      "size": 6711,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 33,
+      "pages": 17
+    },
+    "annex-h/simple-graphics.pdf": {
+      "sha256": "9b47c0e4d43ede41cd67dc03b48eec776c60303fd4ae27ebc6e5b89393cb2fbb",
+      "size": 2938,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 6,
+      "pages": 1
+    },
+    "annex-h/simple-text-string.pdf": {
+      "sha256": "8512a6f9aa7e4f0115e269eed58f7d3a8dec0470e72d32ee5854d57875f4e749",
+      "size": 3191,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 7,
+      "pages": 1
+    },
+    "annex-h/sub-standard-structure-type.pdf": {
+      "sha256": "612b319b90362c86cc415fe42c2bcaeabdaa858cfa86982d7101d01561fadb36",
+      "size": 3539,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 16,
+      "pages": 1
+    },
+    "annex-h/table-of-contents.pdf": {
+      "sha256": "48c7ef2d76d9bb826b3912529af04ad2e26ca4a49c97b80ce0815fd51b3c0f12",
+      "size": 11329,
+      "version": "1.4",
+      "status": "ok",
+      "xref_entries": 50,
+      "pages": 3
+    },
+    "synthetic/comments-and-whitespace.pdf": {
+      "sha256": "acecc332c050ddc2db68a838a930907e04d551b520548373602b8451883a40f7",
+      "size": 348,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/empty-structures.pdf": {
+      "sha256": "56875563f0540f13a4e58cbd16b4de58c46765ca001a332e9134c3b37e811886",
+      "size": 343,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/leading-garbage.pdf": {
+      "sha256": "2f8cd8cd66e20b1c32173e00cd7f3a227625782ce3b1df8aa7758ebdeab1bbe1",
+      "size": 353,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/malformed-number.pdf": {
+      "sha256": "ed36b083ef23040600d673a268b5abdc1ef19d1527a8825f7c1efe971d5e2e50",
+      "size": 74,
+      "version": null,
+      "status": "ok",
+      "xref_entries": 0,
+      "pages": null
+    },
+    "synthetic/minimal-classic.pdf": {
+      "sha256": "19b03553c62307514bc17b7daa548a4b76011b6874b7e4328f7d653de59b061d",
+      "size": 325,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 1
+    },
+    "synthetic/missing-startxref.pdf": {
+      "sha256": "c2a4deddc52b4ce194abf9de03244167bf34ae7f9588257773eb054b9ff62238",
+      "size": 111,
+      "version": null,
+      "status": "ok",
+      "xref_entries": 0,
+      "pages": null
+    },
+    "synthetic/multi-subsection-xref.pdf": {
+      "sha256": "744069aa2d3fbf6f3143b692df02185df1f70e0d92e96b97de6ead7c745836fa",
+      "size": 324,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": null
+    },
+    "synthetic/name-and-hex-escapes.pdf": {
+      "sha256": "245c8f31f972908d90061b87ae40b2216ca6c6d02c9cbfc8ff2e9e4dabf22edf",
+      "size": 313,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/stream-scan-fallback.pdf": {
+      "sha256": "954dcccfd451644d2132930734b7cd3593f2102d95f829c62abfef4b19febb0d",
+      "size": 311,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/stream-self-validating-length.pdf": {
+      "sha256": "5778cdcd0e440cec1e5155c21ff4743abf9a0f54c68707a2f90a1183b3dd8419",
+      "size": 301,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/string-escapes.pdf": {
+      "sha256": "0aaf0bbe472b31d3ce135fe3eb3c8af6e86ee6270639e944478a5479bc42aaed",
+      "size": 328,
+      "version": "1.7",
+      "status": "ok",
+      "xref_entries": 4,
+      "pages": 0
+    },
+    "synthetic/unterminated-string.pdf": {
+      "sha256": "0890cda57493395ee64a2c4ecc9a5ad2bf39e3fb173cb51444712723a7fffbfa",
+      "size": 85,
+      "version": null,
+      "status": "ok",
+      "xref_entries": 0,
+      "pages": null
+    }
+  }
+}

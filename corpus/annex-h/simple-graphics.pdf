@@ -1,0 +1,98 @@
+%PDF-1.4
+%©©
+% Copyright © PDF Association
+
+%! [0] EXAMPLE | 32000-2:2020 | Appendix H | 4
+1 0 obj                                           % Catalog object used to locate everything else
+<<
+    /Type /Catalog
+    /Pages 3 0 R
+>>
+endobj
+
+2 0 obj                                           % Document Info entry
+<<
+    /Subject (Simple graphics)                    % The document's subject.
+    /Title (Simple graphics)                      % The document's title.
+    /CreationDate (D:20210728170141-08'00')       % The document's creation date.
+    /Author (PDF Association � 2023)              % The document's author.
+>>
+endobj
+
+3 0 obj                                           % Pages catalog, containing a single page
+<<
+    /Type /Pages
+    /Kids [ 4 0 R ]
+    /Count 1
+>>
+endobj
+
+4 0 obj                                           % Page dictionary
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources << >>
+    /Contents 5 0 R
+>>
+endobj
+
+5 0 obj
+<<
+    /Length 1666                                  % Page contents for page 1
+>>
+stream
+%! [1] REPLACE | ...
+    % Draw a line segment, using the default colour space, colour and line width.
+    % The initial colour space is DeviceGray and the initial colour is black.
+    % The initial line width is 1.0.
+    50 250 m
+    50 350 l
+    S
+
+    % Draw a thicker, dashed line segment.
+    q                                             % Save graphics state
+    4 w                                           % Set line width to 4 user space units
+    [4 6] 0 d                                     % Set dash pattern to 4 units on, 6 units off
+    50 250 m
+    350 250 l
+    S
+    Q                                             % Restore graphics state - undo w and d
+
+    % Draw a rectangle with a 1-unit red border, filled with light blue.
+    1.0 0.0 0.0 RG                                % Red (in calibrated RGB) for stroke colour
+    0.5 0.75 1.0 rg                               % Light blue (in calibrated RGB) for fill colour
+    150 300 50 75 re
+    B                                             % fill/stroke with non-zero winding number rule
+
+    % Draw a curve filled with gray (DeviceGray, not calibrated RGB) and with a coloured border.
+    0.5 0.1 0.2 RG
+    0.7 g                                         % DeviceGray (uncalibrated); or 0.7 0.7 0.7 scn
+                                                  % for a neutral (gray) in calibrated
+                                                  % ICC-based RGB
+    250 300 m
+    250 350 350 350 350 300 c
+    b                                             % Close, fill, and stroke path using non-zero
+                                                  % winding
+%! [1]
+endstream
+endobj
+
+xref
+0 6
+0000000000 65535 f
+0000000099 00000 n
+0000000254 00000 n
+0000000656 00000 n
+0000000820 00000 n
+0000001017 00000 n
+trailer
+<<
+    /Size 6
+    /Root 1 0 R
+    /Info 2 0 R
+>>
+startxref
+2809
+%%EOF
+%! [0]

@@ -1,0 +1,581 @@
+%PDF-1.4
+%©©
+% Copyright © PDF Association
+
+%! [0] EXAMPLE | 32000-2:2020 | Appendix H | 8
+1 0 obj                                           % Catalog object used to locate everything else
+<<
+    /Type /Catalog
+    /Pages 3 0 R
+    /StructTreeRoot 12 0 R
+>>
+endobj
+
+2 0 obj                                           % Document Info entry
+<<
+    /Subject (Table of Contents)                  % The document's subject.
+    /Title (Table of Contents)                    % The document's title.
+    /CreationDate (D:20210728170141-08'00')       % The document's creation date.
+    /Author (PDF Association � 2023)              % The document's author.
+>>
+endobj
+
+3 0 obj                                           % Pages catalog
+<<
+    /Type /Pages
+    /Kids [ 4 0 R 5 0 R 6 0 R ]
+    /Count 3
+>>
+endobj
+
+4 0 obj                                           % Page number 1
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources 11 0 R
+    /Contents 8 0 R
+    /StructParents 0
+>>
+endobj
+
+5 0 obj                                           % Page number 2
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources 11 0 R
+    /Contents 9 0 R
+>>
+endobj
+
+6 0 obj                                           % Page number 3
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources 11 0 R
+    /Contents 10 0 R
+>>
+endobj
+
+7 0 obj                                           % Font dictionary
+<<
+    /Type /Font
+    /Subtype /Type1
+    /BaseFont /Helvetica
+>>
+endobj
+
+8 0 obj                                           % Page contents for page 1
+<<
+    /Length 1401
+>>
+stream
+%! [1] REPLACE | ...
+1 0 0 1 50 500 cm
+BT
+    30 TL
+    /F1 20 Tf
+        /Caption <</MCID 0>>BDC (TABLE OF CONTENTS)Tj EMC
+        /Lbl <</MCID 1>>BDC T* (1. )Tj EMC
+        /Reference <</MCID 2>>BDC (Chapter One )Tj EMC
+        /NonStruct <</MCID 3>>BDC (. . . . . . . . . )Tj EMC
+        /Reference <</MCID 4>>BDC (2)Tj EMC
+        /Lbl <</MCID 5>>BDC T* (1.1 )Tj EMC
+        /Reference <</MCID 6>>BDC (Section A )Tj EMC
+        /NonStruct <</MCID 7>>BDC (. . . . . . . . . . )Tj EMC
+        /Reference <</MCID 8>>BDC (2 )Tj EMC
+        /Lbl <</MCID 9>>BDC T* (1.2 )Tj EMC
+        /Reference <</MCID 10>>BDC (Section B )Tj EMC
+        /NonStruct <</MCID 11>>BDC (. . . . . . . . . . )Tj EMC
+        /Reference <</MCID 12>>BDC (2 )Tj EMC
+        /Lbl <</MCID 13>>BDC T* (2. )Tj EMC
+        /Reference <</MCID 14>>BDC (Chapter Two )Tj EMC
+        /NonStruct <</MCID 15>>BDC (. . . . . . . . )Tj EMC
+        /Reference <</MCID 16>>BDC (3 )Tj EMC
+        /Lbl <</MCID 17>>BDC T* (3. )Tj EMC
+        /Reference <</MCID 18>>BDC (Chapter Three )Tj EMC
+        /NonStruct <</MCID 19>>BDC (. . . . . . . )Tj EMC
+        /Reference <</MCID 20>>BDC (3 )Tj EMC
+        /Lbl <</MCID 21>>BDC T* (3.1 )Tj EMC
+        /Reference <</MCID 22>>BDC (Section A )Tj EMC
+        /NonStruct <</MCID 23>>BDC (. . . . . . . . . . )Tj EMC
+        /Reference <</MCID 24>>BDC (3 )Tj EMC
+ET
+%! [1]
+endstream
+endobj
+
+9 0 obj                                           % Page contents for page 2
+<<
+    /Length 162
+>>
+stream
+%! [2] REPLACE | ...
+BT
+1 0 0 1 50 500 Tm
+    /F1 20 Tf
+    (Chapter one) Tj
+    0 -200 Td
+    (Section A) Tj
+    0 -200 Td
+    (Section B) Tj
+ET
+%! [2]
+endstream
+endobj
+
+10 0 obj                                          % Page contents for page 3
+<<
+    /Length 165
+>>
+stream
+%! [3] REPLACE | ...
+BT
+1 0 0 1 50 500 Tm
+    /F1 20 Tf
+    (Chapter two) Tj
+    0 -200 Td
+    (Chapter Tree) Tj
+    0 -200 Td
+    (Section A) Tj
+ET
+%! [3]
+endstream
+endobj
+
+11 0 obj                                          % Resources dictionary
+<<
+    /Font
+    <<
+        /F1 7 0 R
+    >>
+>>
+endobj
+
+12 0 obj                                          % StructTreeRoot dictionary
+<<
+    /Type /StructTreeRoot
+    /ParentTree 13 0 R
+    /ParentTreeNextKey 1
+    /K [ 49 0 R ]
+>>
+endobj
+
+13 0 obj                                          % ParentTree dictionary
+<<
+    /Nums [ 0 14 0 R ]
+>>
+endobj
+
+14 0 obj                                          % Nums array
+[ 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 
+  21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 
+  27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 
+  33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 
+  39 0 R ]
+endobj
+
+15 0 obj                                          % StructElem object number 1
+<<
+    /Type /StructElem
+    /S /P
+    /P 40 0 R
+    /Pg 4 0 R
+    /K 0
+>>
+endobj
+
+16 0 obj                                          % StructElem object number 2
+<<
+    /Type /StructElem
+    /S /Lbl
+    /P 41 0 R
+    /Pg 4 0 R
+    /K 1
+>>
+endobj
+
+17 0 obj                                          % StructElem object number 3
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 41 0 R
+    /Pg 4 0 R
+    /K 2
+>>
+endobj
+
+18 0 obj                                          % StructElem object number 4
+<<
+    /Type /StructElem
+    /S /NonStruct
+    /P 41 0 R
+    /Pg 4 0 R
+    /K 3
+>>
+endobj
+
+19 0 obj                                          % StructElem object number 5
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 41 0 R
+    /Pg 4 0 R
+    /K 4
+>>
+endobj
+
+20 0 obj                                          % StructElem object number 6
+<<
+    /Type /StructElem
+    /S /Lbl
+    /P 42 0 R
+    /Pg 4 0 R
+    /K 5
+>>
+endobj
+
+21 0 obj                                          % StructElem object number 7
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 42 0 R
+    /Pg 4 0 R
+    /K 6
+>>
+endobj
+
+22 0 obj                                          % StructElem object number 8
+<<
+    /Type /StructElem
+    /S /NonStruct
+    /P 42 0 R
+    /Pg 4 0 R
+    /K 7
+>>
+endobj
+
+23 0 obj                                          % StructElem object number 9
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 42 0 R
+    /Pg 4 0 R
+    /K 8
+>>
+endobj
+
+24 0 obj                                          % StructElem object number 10
+<<
+    /Type /StructElem
+    /S /Lbl
+    /P 43 0 R
+    /Pg 4 0 R
+    /K 9
+>>
+endobj
+
+25 0 obj                                          % StructElem object number 11
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 43 0 R
+    /Pg 4 0 R
+    /K 10
+>>
+endobj
+
+26 0 obj                                          % StructElem object number 12
+<<
+    /Type /StructElem
+    /S /NonStruct
+    /P 43 0 R
+    /Pg 4 0 R
+    /K 11
+>>
+endobj
+
+27 0 obj                                          % StructElem object number 13
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 43 0 R
+    /Pg 4 0 R
+    /K 12
+>>
+endobj
+
+28 0 obj                                          % StructElem object number 14
+<<
+    /Type /StructElem
+    /S /Lbl
+    /P 44 0 R
+    /Pg 4 0 R
+    /K 13
+>>
+endobj
+
+29 0 obj                                          % StructElem object number 15
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 44 0 R
+    /Pg 4 0 R
+    /K 14
+>>
+endobj
+
+30 0 obj                                          % StructElem object number 16
+<<
+    /Type /StructElem
+    /S /NonStruct
+    /P 44 0 R
+    /Pg 4 0 R
+    /K 15
+>>
+endobj
+
+31 0 obj                                          % StructElem object number 17
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 44 0 R
+    /Pg 4 0 R
+    /K 16
+>>
+endobj
+
+32 0 obj                                          % StructElem object number 18
+<<
+    /Type /StructElem
+    /S /Lbl
+    /P 45 0 R
+    /Pg 4 0 R
+    /K 17
+>>
+endobj
+
+33 0 obj                                          % StructElem object number 19
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 45 0 R
+    /Pg 4 0 R
+    /K 18
+>>
+endobj
+
+34 0 obj                                          % StructElem object number 20
+<<
+    /Type /StructElem
+    /S /NonStruct
+    /P 45 0 R
+    /Pg 4 0 R
+    /K 19
+>>
+endobj
+
+35 0 obj                                          % StructElem object number 21
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 45 0 R
+    /Pg 4 0 R
+    /K 20
+>>
+endobj
+
+36 0 obj                                          % StructElem object number 22
+<<
+    /Type /StructElem
+    /S /Lbl
+    /P 46 0 R
+    /Pg 4 0 R
+    /K 21
+>>
+endobj
+
+37 0 obj                                          % StructElem object number 23
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 46 0 R
+    /Pg 4 0 R
+    /K 22
+>>
+endobj
+
+38 0 obj                                          % StructElem object number 24
+<<
+    /Type /StructElem
+    /S /NonStruct
+    /P 46 0 R
+    /Pg 4 0 R
+    /K 23
+>>
+endobj
+
+39 0 obj                                          % StructElem object number 25
+<<
+    /Type /StructElem
+    /S /Reference
+    /P 46 0 R
+    /Pg 4 0 R
+    /K 24
+>>
+endobj
+
+40 0 obj                                          % StructElem object number 26
+<<
+    /Type /StructElem
+    /S /Caption
+    /P 49 0 R
+    /K [ 15 0 R ]
+>>
+endobj
+
+41 0 obj                                          % StructElem object number 27
+<<
+    /Type /StructElem
+    /S /TOCI
+    /P 49 0 R
+    /K [ 16 0 R 17 0 R 18 0 R 19 0 R ]
+>>
+endobj
+
+42 0 obj                                          % StructElem object number 28
+<<
+    /Type /StructElem
+    /S /TOCI
+    /P 47 0 R
+    /K [ 20 0 R 21 0 R 22 0 R 23 0 R ]
+>>
+endobj
+
+43 0 obj                                          % StructElem object number 29
+<<
+    /Type /StructElem
+    /S /TOCI
+    /P 47 0 R
+    /K [ 24 0 R 25 0 R 26 0 R 27 0 R ]
+>>
+endobj
+
+44 0 obj                                          % StructElem object number 30
+<<
+    /Type /StructElem
+    /S /TOCI
+    /P 49 0 R
+    /K [ 28 0 R 29 0 R 30 0 R 31 0 R ]
+>>
+endobj
+
+45 0 obj                                          % StructElem object number 31
+<<
+    /Type /StructElem
+    /S /TOCI
+    /P 49 0 R
+    /K [ 32 0 R 33 0 R 34 0 R 35 0 R ]
+>>
+endobj
+
+46 0 obj                                          % StructElem object number 32
+<<
+    /Type /StructElem
+    /S /TOCI
+    /P 48 0 R
+    /K [ 36 0 R 37 0 R 38 0 R 39 0 R ]
+>>
+endobj
+
+47 0 obj                                          % StructElem object number 33
+<<
+    /Type /StructElem
+    /S /TOC
+    /P 49 0 R
+    /K [ 42 0 R 43 0 R ]
+>>
+endobj
+
+48 0 obj                                          % StructElem object number 34
+<<
+    /Type /StructElem
+    /S /TOC
+    /P 49 0 R
+    /K [ 46 0 R ]
+>>
+endobj
+
+49 0 obj                                          % StructElem object number 35
+<<
+    /Type /StructElem
+    /S /TOC
+    /P 12 0 R
+    /K [ 40 0 R 41 0 R 47 0 R 44 0 R 45 0 R 48 0 R ]
+>>
+endobj
+
+xref
+0 50
+0000000000 65535 f
+0000000099 00000 n
+0000000282 00000 n
+0000000684 00000 n
+0000000834 00000 n
+0000001052 00000 n
+0000001248 00000 n
+0000001445 00000 n
+0000001596 00000 n
+0000003132 00000 n
+0000003428 00000 n
+0000003727 00000 n
+0000003865 00000 n
+0000004058 00000 n
+0000004175 00000 n
+0000004445 00000 n
+0000004617 00000 n
+0000004791 00000 n
+0000004971 00000 n
+0000005151 00000 n
+0000005331 00000 n
+0000005505 00000 n
+0000005685 00000 n
+0000005865 00000 n
+0000006045 00000 n
+0000006220 00000 n
+0000006402 00000 n
+0000006584 00000 n
+0000006766 00000 n
+0000006942 00000 n
+0000007124 00000 n
+0000007306 00000 n
+0000007488 00000 n
+0000007664 00000 n
+0000007846 00000 n
+0000008028 00000 n
+0000008210 00000 n
+0000008386 00000 n
+0000008568 00000 n
+0000008750 00000 n
+0000008932 00000 n
+0000009105 00000 n
+0000009296 00000 n
+0000009487 00000 n
+0000009678 00000 n
+0000009869 00000 n
+0000010060 00000 n
+0000010251 00000 n
+0000010427 00000 n
+0000010596 00000 n
+trailer
+<<
+    /Size 50
+    /Root 1 0 R
+    /Info 2 0 R
+>>
+startxref
+10800
+%%EOF
+%! [0]

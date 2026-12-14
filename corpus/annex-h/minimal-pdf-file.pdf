@@ -1,0 +1,87 @@
+%PDF-1.4
+%©©
+% Copyright © PDF Association
+
+%! [0] EXAMPLE | 32000-2:2020 | Appendix H | 2
+1 0 obj                                           % Catalog object used to locate everything else
+<<
+    /Type /Catalog
+    /Pages 3 0 R
+>>
+endobj
+
+2 0 obj                                           % Document Info entry
+<<
+    /Subject (Minimal PDF file)                   % The document's subject.
+    /Title (Minimal PDF file)                     % The document's title.
+    /CreationDate (D:20210728170141-08'00')       % The document's creation date.
+    /Author (PDF Association � 2023)              % The document's author.
+>>
+endobj
+
+3 0 obj                                           % Pages catalog, containing a single page
+<<
+    /Type /Pages
+    /Kids [ 4 0 R ]
+    /Count 1
+>>
+endobj
+
+4 0 obj                                           % Page dictionary
+<<
+    /Type /Page
+    /Parent 3 0 R
+    /MediaBox [ 0 0 400 600 ]
+    /Resources
+    <<
+        /Font
+        <<
+            /F1 5 0 R
+        >>
+    >>
+    /Contents 6 0 R
+>>
+endobj
+
+5 0 obj                                           % Font dictionary
+<<
+    /Type /Font
+    /Subtype /Type1
+    /BaseFont /Helvetica
+>>
+endobj
+
+6 0 obj                                           % Page contents for page 1
+<<
+    /Length 102
+>>
+stream
+%! [1] REPLACE | ...
+BT
+    1 0 0 1 125 300 Tm
+    /F1 20 Tf
+    (Minimal PDF file) Tj
+ET
+%! [1]
+endstream
+endobj
+
+xref
+0 7
+0000000000 65535 f
+0000000099 00000 n
+0000000254 00000 n
+0000000656 00000 n
+0000000820 00000 n
+0000001089 00000 n
+0000001240 00000 n
+trailer
+<<
+    /Size 7
+    /Root 1 0 R
+    /Info 2 0 R
+>>
+startxref
+1476
+%%EOF
+%! [0]
