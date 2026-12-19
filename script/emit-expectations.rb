@@ -27,23 +27,41 @@ def observe(bytes)
   sxref = Pdfrb::Source::TrailerReader.startxref_offset(io)
   raise Pdfrb::ParseError, "missing startxref" unless sxref
 
-  keyword = find_xref_keyword(io, sxref)
-  raise Pdfrb::ParseError, "cannot locate xref at #{sxref}" unless keyword
+  xref, trailer = read_xref_section(io, sxref)
+  raise Pdfrb::ParseError, "cannot locate xref at #{sxref}" unless xref
 
-  xref = Pdfrb::Source::XrefTableReader.read(io, keyword)
-  trailer = read_trailer_dict(io)
   prev = trailer && trailer[:Prev]
   while prev.is_a?(Integer)
-    keyword = find_xref_keyword(io, prev)
-    break unless keyword
+    earlier, earlier_trailer = read_xref_section(io, prev)
+    break unless earlier
 
-    earlier = Pdfrb::Source::XrefTableReader.read(io, keyword)
-    earlier_trailer = read_trailer_dict(io)
     xref = merge_gaps(xref, earlier)
     trailer = earlier_trailer
     prev = trailer && trailer[:Prev]
   end
   [version, xref]
+end
+
+# One cross-reference section: the classic `xref` table (with pdfrb's
+# startxref drift tolerance) or, for PDF 1.5+ files, a cross-reference
+# stream object (`/Type /XRef`) at the offset itself.
+def read_xref_section(io, offset)
+  keyword = find_xref_keyword(io, offset)
+  if keyword
+    xref = Pdfrb::Source::XrefTableReader.read(io, keyword)
+    return [xref, read_trailer_dict(io)]
+  end
+
+  io.seek(offset, IO::SEEK_SET)
+  object = begin
+    Pdfrb::Source::Parser.new(Pdfrb::Source::Tokenizer.new(io)).parse_indirect_object
+  rescue StandardError
+    nil
+  end
+  return [nil, nil] unless object.is_a?(Pdfrb::Model::Cos::Stream) && object[:Type] == :XRef
+
+  xref = Pdfrb::Source::XrefStreamReader.read(object, nil)
+  [xref, object.value]
 end
 
 # Earlier revisions fill gaps; existing keys keep the latest value.
