@@ -90,6 +90,83 @@
       "version": "1.4",
       "xref_entries": 50
     },
+    "pdf20/conformance-4.pdf": {
+      "sha256": "da4b5aff4b91e913be5d4619a99e29b6efe7ccbdc977a4cc66a4a96d08c968cc",
+      "size": 4298,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 7
+    },
+    "pdf20/conformance-4e.pdf": {
+      "sha256": "86b05617f89efae17f9330e02554c938a48b88a005331f67faffb43714ec4472",
+      "size": 4344,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 7
+    },
+    "pdf20/conformance-4f.pdf": {
+      "sha256": "e9eec92d61a63fa475892d05858fff20d780adc6e968a82a2e60d6c2119a2b15",
+      "size": 4682,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 9
+    },
+    "pdf20/conformance-ua2.pdf": {
+      "sha256": "fe79ca02255a35ede088ac79ffe6a076a215271750006bc6b7616e5ab99f3b54",
+      "size": 1434,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 9
+    },
+    "pdf20/conformance-wt1a.pdf": {
+      "sha256": "6841efb6ee26f3e5320ff5c2944bbd3b6ef7a2f3ef9cce5a54c547b35e9c96a5",
+      "size": 1644,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 9
+    },
+    "pdf20/conformance-wt1r.pdf": {
+      "sha256": "dcce8601653b53bf516ef79bcf0b3f66dad36b5c0c72723ee36e9cb40447ee69",
+      "size": 1636,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 9
+    },
+    "pdf20/encrypted-aes-128.pdf": {
+      "sha256": "17a6a7d757c1fd27480e981e6fd4de0b4b21c3c5fa0e31b99a8aaecdbd330bdc",
+      "size": 3060,
+      "status": "ok",
+      "version": "1.4",
+      "xref_entries": 7
+    },
+    "pdf20/encrypted-aes-256.pdf": {
+      "sha256": "e8d43fd8c05a3d8ad8b805b6152ff66ba943b4d88a5c58a042d3464f834a7b9b",
+      "size": 3302,
+      "status": "ok",
+      "version": "1.4",
+      "xref_entries": 7
+    },
+    "pdf20/encrypted-rc4-128.pdf": {
+      "sha256": "a3fe0b71bb78c3941bac09c3a2eaddd4eca5773477d10bba9f3d3db49fb8fdc0",
+      "size": 2733,
+      "status": "ok",
+      "version": "1.4",
+      "xref_entries": 7
+    },
+    "pdf20/encrypted-rc4-40.pdf": {
+      "sha256": "64dc8f9942abd19afdd02c5b924d12aebb9386af9b02e1ed499ff3dee1c902c9",
+      "size": 2732,
+      "status": "ok",
+      "version": "1.4",
+      "xref_entries": 7
+    },
+    "pdf20/writer-minimal.pdf": {
+      "sha256": "eb7499988b57bcb130aabb15534db8f5ba91df5452f5f525826de79821a9e165",
+      "size": 416,
+      "status": "ok",
+      "version": "2.0",
+      "xref_entries": 5
+    },
     "synthetic/comments-and-whitespace.pdf": {
       "sha256": "acecc332c050ddc2db68a838a930907e04d551b520548373602b8451883a40f7",
       "size": 348,
